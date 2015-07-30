@@ -12,7 +12,7 @@ BooksController.cs
 
 2. How many tables will your database contain?
 
-2 Authors and Books
+Two, Authors and Books
 
 3. What model types did you create, and what do they store?
 
