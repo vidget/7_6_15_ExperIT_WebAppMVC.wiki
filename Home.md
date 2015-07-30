@@ -16,5 +16,5 @@ BooksController.cs
 
 3. What model types did you create, and what do they store?
 
-Author.cs stores Id & Name
-Books.cs stores Id, Title, Price, Genre, AuthorId & Author
+ Author.cs stores Id & Name
+ Books.cs stores Id, Title, Price, Genre, AuthorId & Author
